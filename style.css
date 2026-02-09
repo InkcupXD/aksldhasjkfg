@@ -1,0 +1,279 @@
+:root {
+  /* Light Mode Palette */
+  --bg-primary: #ffffff;
+  --bg-footer: #f2f2f2;
+  --text-main: #202124;
+  --text-subtle: #70757a;
+  --border-color: #dfe1e5;
+  --search-bg: #ffffff;
+  --search-hover-shadow: 0 1px 6px rgba(32,33,36,0.28);
+  --btn-bg: #f8f9fa;
+  --btn-text: #3c4043;
+  --accent-blue: #4285f4;
+  --sign-in-blue: #1a73e8;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Navigation */
+header {
+  padding: 6px;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  height: 60px;
+}
+
+.top-nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+.top-nav-link {
+  font-size: 13px;
+  color: var(--text-main);
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+.top-nav-link:hover {
+  text-decoration: underline;
+}
+
+.sign-in-btn {
+  background-color: var(--sign-in-blue);
+  color: #ffffff !important;
+  font-weight: 500;
+  padding: 9px 23px;
+  border-radius: 4px;
+  margin-left: 10px;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.sign-in-btn:hover {
+  text-decoration: none !important;
+  background-color: #1b66c9;
+  box-shadow: 0 1px 3px rgba(60,64,67,0.3);
+}
+
+/* Dots Icon */
+.dots-container {
+  display: grid;
+  grid-template-columns: repeat(3, 4px);
+  gap: 3px;
+  padding: 10px;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.dots-container:hover {
+  background: rgba(60, 64, 67, 0.08);
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background-color: #5f6368;
+  border-radius: 50%;
+}
+
+/* Search Area */
+.search-area {
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.google-logo-img {
+  width: 272px;
+  max-width: 80%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.search-form {
+  width: 90%;
+  max-width: 584px;
+  height: 46px;
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+  background-color: var(--search-bg);
+  transition: box-shadow 0.2s;
+}
+
+.search-form:hover, .search-form:focus-within {
+  box-shadow: var(--search-hover-shadow);
+  border-color: transparent;
+}
+
+.search-left {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.search-left i {
+  color: #9aa0a6;
+  margin-right: 12px;
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-main);
+  font-size: 16px;
+  width: 100%;
+}
+
+.search-icons-container {
+  display: flex;
+  gap: 12px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--accent-blue);
+  font-size: 18px;
+}
+
+/* Search Buttons Layout */
+.search-btn-container {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.search-btn {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: 1px solid transparent;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: border 0.1s, box-shadow 0.1s;
+}
+
+.search-btn:hover {
+  border: 1px solid #dadce0;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+  color: #202124;
+}
+
+/* Footer */
+footer {
+  background-color: var(--bg-footer);
+  color: var(--text-subtle);
+  margin-top: auto;
+}
+
+.footer-location {
+  padding: 15px 30px;
+  border-bottom: 1px solid #dadce0;
+  font-size: 15px;
+}
+
+.footer-menus-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  flex-wrap: wrap;
+}
+
+.footer-links-menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  padding: 0 15px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Logic */
+
+/* Mobile & Tablet (up to 767px) */
+@media screen and (max-width: 767px) {
+  .desktop-link {
+    display: none;
+  }
+
+  .top-nav {
+    padding: 0 10px;
+  }
+
+  .footer-menus-container {
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer-links-menu {
+    justify-content: center;
+  }
+}
+
+/* Small Screens (up to 400px) */
+@media screen and (max-width: 400px) {
+  .google-logo-img {
+    width: 180px;
+  }
+
+  .search-btn-container {
+    flex-direction: column;
+    width: 80%;
+  }
+
+  .search-btn {
+    width: 100%;
+    padding: 12px;
+  }
+}
